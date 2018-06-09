@@ -14,4 +14,4 @@ As we already included Window version of them, you don't need any work if you ar
 Any printer that Printrun supports is OK.  
 Just connect it to your PC and test with Printrun.  
 
-Now enjoy your creating!
+### Now enjoy your creating!
