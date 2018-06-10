@@ -17,6 +17,6 @@ Just put <code>EditableObject</code> script to whatever you want control.
 After that, call <code>Init()</code> of <code>EditableObject</code>. Thats all.  
 
 <pre><code>private void Awake(){
-    EditableObject eObject = addComponent<EditableObject>();
+    EditableObject eObject = addComponent&lt;EditableObject&gt;();
     eObject.Init();
 }</code></pre>
