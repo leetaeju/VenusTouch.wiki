@@ -1,8 +1,12 @@
 # Vertex control
+<img src="https://github.com/leetaeju/VenusTouch/blob/master/Wiki%20Resources/images/vertex.png" width="400px" height="300px"/>
+  
 Modeling with pre-made blocks is pretty limited.  
 So we developed vertex control system for more variation.  
   
 ### Pre-processing
+<img src="https://github.com/leetaeju/VenusTouch/blob/master/Wiki%20Resources/images/remove line.png" width = "200px"/> 
+   
 We uses vertex, triangle and normal information that are used in rendering.  
 Pre-processing them like removing duplication, non-edge lines.
   
